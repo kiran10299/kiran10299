@@ -36,13 +36,19 @@ Production-grade engineering platforms demonstrating 5+ years of expertise in Te
 
 <table>
   <tr>
+    <td colspan="2">
+      <h3 align="center">🛰️ <a href="https://github.com/kiran10299/Universal-Device-Communicator">Universal-Device-Communicator (OmniComm Studio)</a> &middot; <a href="https://kiran10299.github.io/omnicomm.html">🌐 Live Web App</a></h3>
+      <p>Universal open-source <strong>Hardware, Fieldbus & Vision Communicator</strong> (Python SDK + Interactive Web Console) supporting <strong>9 protocols</strong> in one unified interface: <strong>SCPI/VISA</strong>, <strong>RS-232/UART</strong>, <strong>Modbus RTU (RS-485)</strong>, <strong>Modbus TCP</strong>, <strong>TCP/IP</strong>, <strong>UDP</strong>, <strong>Telnet</strong>, <strong>CAN Bus 2.0A/B (SLCAN)</strong>, and <strong>USB / DirectShow / TCP Camera Vision</strong>. Connect any instrument, PLC, sensor, or camera and immediately execute <strong>Read, Write, and Query</strong> operations with live CRC-16 calculation, register table editing, and WebSerial/WebRTC hardware bridges.</p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%">
       <h3 align="center">⚡ <a href="https://github.com/kiran10299/OpenATE-Engine">OpenATE-Engine</a></h3>
       <p>Enterprise <strong>Automated Test Equipment (ATE)</strong> execution framework built in Python. Features SCPI/VISA Hardware Abstraction Layer (HAL) for multi-vendor instruments (DMM, Power Supply, Oscilloscope), multi-threaded state-machine sequencer, limit compliance evaluations, SQLite datalogging, and automated HTML/CSV compliance certificates.</p>
     </td>
     <td width="50%">
       <h3 align="center">📊 <a href="https://github.com/kiran10299/EdgeVibe-Pro">EdgeVibe-Pro</a></h3>
-      <p>Industrial Edge <strong>Vibration DAQ & Diagnostic Engine</strong> complying with <strong>ISO 10816-3</strong> machine health standards. Features zero-copy thread-safe circular ring buffer, real-time Hanning FFT spectral DSP, Bearing Fault Kurtosis/Crest Factor calculation, trip alarms, and Modbus TCP SCADA holding register gateway.</p>
+      <p>Industrial Edge <strong>Vibration DAQ & Diagnostic Engine</strong> for real-time machine health monitoring. Features zero-copy thread-safe circular ring buffer, real-time Hanning FFT spectral DSP, Bearing Fault Kurtosis/Crest Factor calculation, automated safety trip alarms, and Modbus TCP SCADA holding register gateway.</p>
     </td>
   </tr>
 </table>
@@ -101,8 +107,9 @@ Check out my robotics, computer vision, and desktop automation tools:
 ### 🛠️ Languages & Tools
 
 **Languages:** Python, LabVIEW, C/C++  
+**LabVIEW Architectures:** Queues, Notifiers, State Machine Architecture, JKI State Machine, Queued Message Handler (QMH), Delacor QMH (DQMH)  
 **Robotics & CV:** ROS, Gazebo, OpenCV, TensorFlow, YOLO, MediaPipe, DeepSORT  
-**Communication Protocols:** RS-485, TCP/IP, Modbus, CAN Bus, SCPI, HART, GPIB  
+**Communication Protocols:** RS-485, RS-232, TCP/IP, UDP, Modbus RTU/TCP, CAN Bus, SCPI, HART, GPIB, Telnet, USB  
 **Hardware & DAQ:** Arbitrary Waveform Generators, Oscilloscopes, Power Analyzers, Advantech, Yokogawa GM10, HIOKI
 
 ---
