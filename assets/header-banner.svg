@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b16"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="accGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="55%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#facc15"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(56,189,248,0.07)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="280" rx="22" fill="url(#bgGrad)"/>
+  <rect width="1200" height="280" rx="22" fill="url(#grid)"/>
+  <rect x="2" y="2" width="1196" height="276" rx="20" fill="none" stroke="url(#accGrad)" stroke-opacity="0.35" stroke-width="2"/>
+
+  <!-- Subtle oscilloscope waveform across background -->
+  <path d="M 40 220 C 120 220, 140 165, 190 165 C 240 165, 250 245, 310 245 C 370 245, 390 135, 450 135 C 510 135, 530 232, 610 218 C 690 204, 710 175, 780 185 C 850 195, 890 125, 955 125 C 1020 125, 1045 235, 1110 210 L 1165 205"
+        fill="none" stroke="url(#accGrad)" stroke-opacity="0.28" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Monogram badge on left -->
+  <rect x="58" y="64" width="124" height="124" rx="26" fill="#0b1224" stroke="url(#accGrad)" stroke-width="2.5"/>
+  <text x="120" y="142" text-anchor="middle" font-family="Segoe UI, Arial Black, sans-serif" font-size="52" font-weight="900" fill="url(#accGrad)">KS.</text>
+
+  <!-- Main Heading & Subtitle -->
+  <text x="218" y="106" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="44" font-weight="800" fill="#f8fafc">Kiran Shivakumar</text>
+  <text x="220" y="144" font-family="Consolas, JetBrains Mono, monospace" font-size="20" font-weight="600" fill="#38bdf8">Application Engineer · LabVIEW ATE · Robotics · Computer Vision</text>
+  <text x="220" y="176" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16" fill="#94a3b8">ISRO SAC · NPCIL · Tata Power · LG India · Ducom Aerospace  |  Bengaluru, India</text>
+
+  <!-- Feature Pills bottom row -->
+  <g transform="translate(220, 198)">
+    <rect x="0" y="0" width="218" height="32" rx="16" fill="rgba(16,185,129,0.16)" stroke="#10b981" stroke-width="1.2"/>
+    <text x="109" y="21" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#6ee7b7">14 LIVE BROWSER LABS</text>
+
+    <rect x="234" y="0" width="210" height="32" rx="16" fill="rgba(56,189,248,0.14)" stroke="#38bdf8" stroke-width="1.2"/>
+    <text x="339" y="21" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#bae6fd">SCPI · MODBUS · CAN · FX5U</text>
+
+    <rect x="460" y="0" width="224" height="32" rx="16" fill="rgba(250,204,21,0.14)" stroke="#facc15" stroke-width="1.2"/>
+    <text x="572" y="21" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#fde68a">ROS · 2D SLAM · MEDIAPIPE</text>
+  </g>
+</svg>
