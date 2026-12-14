@@ -1,46 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Kiran Shivakumar — Application Engineer: LabVIEW ATE, AI Vision (YOLOv5s ONNX) and ROS SLAM">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070b16"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060b18"/>
       <stop offset="55%" stop-color="#0f172a"/>
-      <stop offset="100%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#171e3f"/>
     </linearGradient>
-    <linearGradient id="accGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#22d3ee"/>
-      <stop offset="55%" stop-color="#a78bfa"/>
-      <stop offset="100%" stop-color="#facc15"/>
+      <stop offset="38%" stop-color="#0284c7"/>
+      <stop offset="72%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#10b981"/>
     </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(56,189,248,0.07)" stroke-width="1"/>
-    </pattern>
+    <radialGradient id="glow1" cx="85%" cy="24%" r="42%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="20%" cy="85%" r="38%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
   </defs>
 
-  <rect width="1200" height="280" rx="22" fill="url(#bgGrad)"/>
-  <rect width="1200" height="280" rx="22" fill="url(#grid)"/>
-  <rect x="2" y="2" width="1196" height="276" rx="20" fill="none" stroke="url(#accGrad)" stroke-opacity="0.35" stroke-width="2"/>
+  <rect width="1200" height="300" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="14" fill="url(#glow1)"/>
+  <rect width="1200" height="300" rx="14" fill="url(#glow2)"/>
+  <rect width="1200" height="5" fill="url(#accent)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="13" fill="none" stroke="#94a3b8" stroke-opacity="0.22"/>
 
-  <!-- Subtle oscilloscope waveform across background -->
-  <path d="M 40 220 C 120 220, 140 165, 190 165 C 240 165, 250 245, 310 245 C 370 245, 390 135, 450 135 C 510 135, 530 232, 610 218 C 690 204, 710 175, 780 185 C 850 195, 890 125, 955 125 C 1020 125, 1045 235, 1110 210 L 1165 205"
-        fill="none" stroke="url(#accGrad)" stroke-opacity="0.28" stroke-width="3" stroke-linecap="round"/>
-
-  <!-- Monogram badge on left -->
-  <rect x="58" y="64" width="124" height="124" rx="26" fill="#0b1224" stroke="url(#accGrad)" stroke-width="2.5"/>
-  <text x="120" y="142" text-anchor="middle" font-family="Segoe UI, Arial Black, sans-serif" font-size="52" font-weight="900" fill="url(#accGrad)">KS.</text>
-
-  <!-- Main Heading & Subtitle -->
-  <text x="218" y="106" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="44" font-weight="800" fill="#f8fafc">Kiran Shivakumar</text>
-  <text x="220" y="144" font-family="Consolas, JetBrains Mono, monospace" font-size="20" font-weight="600" fill="#38bdf8">Application Engineer · LabVIEW ATE · Robotics · Computer Vision</text>
-  <text x="220" y="176" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16" fill="#94a3b8">ISRO SAC · NPCIL · Tata Power · LG India · Ducom Aerospace  |  Bengaluru, India</text>
-
-  <!-- Feature Pills bottom row -->
-  <g transform="translate(220, 198)">
-    <rect x="0" y="0" width="218" height="32" rx="16" fill="rgba(16,185,129,0.16)" stroke="#10b981" stroke-width="1.2"/>
-    <text x="109" y="21" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#6ee7b7">14 LIVE BROWSER LABS</text>
-
-    <rect x="234" y="0" width="210" height="32" rx="16" fill="rgba(56,189,248,0.14)" stroke="#38bdf8" stroke-width="1.2"/>
-    <text x="339" y="21" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#bae6fd">SCPI · MODBUS · CAN · FX5U</text>
-
-    <rect x="460" y="0" width="224" height="32" rx="16" fill="rgba(250,204,21,0.14)" stroke="#facc15" stroke-width="1.2"/>
-    <text x="572" y="21" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#fde68a">ROS · 2D SLAM · MEDIAPIPE</text>
+  <!-- Subtle engineering grid lines -->
+  <g stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1">
+    <line x1="120" y1="0" x2="120" y2="300"/><line x1="240" y1="0" x2="240" y2="300"/>
+    <line x1="360" y1="0" x2="360" y2="300"/><line x1="480" y1="0" x2="480" y2="300"/>
+    <line x1="600" y1="0" x2="600" y2="300"/><line x1="720" y1="0" x2="720" y2="300"/>
+    <line x1="840" y1="0" x2="840" y2="300"/><line x1="960" y1="0" x2="960" y2="300"/>
+    <line x1="1080" y1="0" x2="1080" y2="300"/>
+    <line x1="0" y1="75" x2="1200" y2="75"/><line x1="0" y1="150" x2="1200" y2="150"/>
+    <line x1="0" y1="225" x2="1200" y2="225"/>
   </g>
+
+  <!-- Right-side DAQ Signal & AI Vision Graphic -->
+  <g transform="translate(880, 46)" opacity="0.9">
+    <rect x="0" y="0" width="265" height="206" rx="12" fill="#0b1224" fill-opacity="0.72" stroke="#38bdf8" stroke-opacity="0.28"/>
+    <text x="16" y="24" fill="#38bdf8" font-family="Consolas, monospace" font-size="11" font-weight="700">DAQ · SCPI · YOLOv5 ONNX</text>
+    <path d="M16 96 L46 96 L64 56 L84 126 L108 38 L128 112 L148 76 L176 76 L194 92 L248 92" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="108" cy="38" r="5" fill="#10b981"/>
+    <ellipse cx="218" cy="138" rx="26" ry="16" fill="#10b981" fill-opacity="0.14" stroke="#10b981" stroke-width="2" stroke-dasharray="5 3"/>
+    <circle cx="218" cy="138" r="3.5" fill="#6ee7b7"/>
+    <text x="16" y="148" fill="#cbd5e1" font-family="Consolas, monospace" font-size="11">Parity: ±0.003 mm</text>
+    <text x="16" y="168" fill="#6ee7b7" font-family="Consolas, monospace" font-size="11">96-Ray RANSAC · 85% Faster</text>
+    <text x="16" y="188" fill="#94a3b8" font-family="Consolas, monospace" font-size="11">kiran10299.github.io</text>
+  </g>
+
+  <!-- Left Executive Typography -->
+  <text x="54" y="64" fill="#38bdf8" font-family="Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2">APPLICATION ENGINEER · BENGALURU · 5+ YEARS ATE, VISION &amp; ROBOTICS</text>
+  <text x="54" y="122" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="48" font-weight="800" letter-spacing="-1">Kiran Shivakumar</text>
+  <text x="54" y="162" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="20" font-weight="500">LabVIEW ATE (QMH / DQMH) · Mixed-Vendor HAL · YOLOv5s ONNX · ROS SLAM</text>
+
+  <!-- Trust Pills Row -->
+  <g transform="translate(54, 194)" font-family="Consolas, monospace" font-size="13" font-weight="700">
+    <rect x="0" y="0" width="96" height="32" rx="16" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <text x="48" y="21" fill="#e2e8f0" text-anchor="middle">ISRO SAC</text>
+
+    <rect x="106" y="0" width="142" height="32" rx="16" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <text x="177" y="21" fill="#e2e8f0" text-anchor="middle">Tata Power 5 kV</text>
+
+    <rect x="258" y="0" width="128" height="32" rx="16" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <text x="322" y="21" fill="#e2e8f0" text-anchor="middle">NPCIL Nuclear</text>
+
+    <rect x="396" y="0" width="150" height="32" rx="16" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <text x="471" y="21" fill="#e2e8f0" text-anchor="middle">Ducom Aerospace</text>
+
+    <rect x="556" y="0" width="212" height="32" rx="16" fill="#064e3b" fill-opacity="0.55" stroke="#10b981" stroke-opacity="0.7"/>
+    <text x="662" y="21" fill="#6ee7b7" text-anchor="middle">Live Browser YOLOv5 AI</text>
+  </g>
+
+  <text x="54" y="266" fill="#7dd3fc" font-family="Consolas, monospace" font-size="13" font-weight="700">Portfolio &amp; 14 Zero-Backend Labs: https://kiran10299.github.io  ·  2-Page ATS Resume PDF Ready</text>
 </svg>
