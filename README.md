@@ -14,7 +14,7 @@
     <img alt="Interactive Portfolio" src="https://img.shields.io/badge/Portfolio-kiran10299.github.io-38bdf8?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
   <a href="https://github.com/kiran10299/Dost-AI-Android/releases/latest/download/DostAI-Assistant.apk" target="_blank">
-    <img alt="Dost.ai Android APK" src="https://img.shields.io/badge/Dost.ai_Android_APK-v1.5_Kotlin-22c55e?style=for-the-badge&logo=android&logoColor=white"/>
+    <img alt="Dost.ai Android APK" src="https://img.shields.io/badge/Dost.ai_Android_APK-v1.10_Kotlin-22c55e?style=for-the-badge&logo=android&logoColor=white"/>
   </a>
   <a href="https://kiran10299.github.io/labs.html" target="_blank">
     <img alt="14 Live Labs" src="https://img.shields.io/badge/14%20Browser%20Labs-Zero%20Backend-6366f1?style=for-the-badge"/>
@@ -22,7 +22,7 @@
   <a href="https://kiran10299.github.io/KIRAN_SHIVAKUMAR_RESUME.pdf" target="_blank">
     <img alt="2-Page Executive Resume PDF" src="https://img.shields.io/badge/Resume%20PDF-2--Page%20ATS-0f172a?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
   </a>
-  <a href="https://kiran10299.github.io/?fit=1" target="_blank">
+  <a href="https://kiran10299.github.io/#recruiterStudio" target="_blank">
     <img alt="Match Your JD" src="https://img.shields.io/badge/Recruiter%20Tool-Match%20Your%20JD-a855f7?style=for-the-badge&logo=target&logoColor=white"/>
   </a>
   <a href="https://www.linkedin.com/in/kiranshivakumar" target="_blank">
@@ -107,7 +107,7 @@ Jump directly to a role-tailored view of projects, Signal-Flow Architecture Diag
 | Domain | Interactive Browser Workbench | What You Can Test Live |
 | :--- | :--- | :--- |
 | **Flagship AI** | **[Live YOLOv5 Wear-Scar AI](https://kiran10299.github.io/vision.html)** *(A4 Cert Export)* | Runs trained `best.pt` (`13.8 MB` FP16 ONNX WASM) + YCrCb Richardson–Lucy deconvolution, CLAHE &amp; 96-ray RANSAC ellipse fit; supports folder batch &amp; webcam. |
-| **HIL &amp; Rack** | **[Split-Screen Virtual HIL Rack](https://kiran10299.github.io/hil-rack.html)** · **[19-Inch ATE Rack Tour](https://kiran10299.github.io/rack-tour.html)** | Docks Dataflow ↔ 2D SLAM ↔ OmniComm over `BroadcastChannel`; clickable 6-unit EIA-310 rack (`PNA-X`, `FX5U 5 kV`, `GM10`). |
+| **HIL &amp; Rack** | **[Split-Screen Virtual HIL Rack](https://kiran10299.github.io/hil-rack.html)** · **[19-Inch ATE Rack Tour](https://kiran10299.github.io/rack-tour.html)** | Docks Dataflow ↔ 2D SLAM ↔ OmniComm over `BroadcastChannel` + **USB WebSerial Bridge & SSE Live Interview Mirror**; clickable 6-unit EIA-310 rack (`PNA-X`, `FX5U 5 kV`, `GM10`). |
 | **LabVIEW &amp; PLC** | **[Dataflow Playground](https://kiran10299.github.io/dataflow.html)** · **[FX5U PLC Ladder](https://kiran10299.github.io/plc-ladder.html)** *(A4 Cert)* | Block Diagram ↔ `Ctrl+E` Front Panel, PID loop, `Ctrl+U` *2014 Spaghetti VI Detox*; 5-rung FX5U ladder + `TON` timer + 5 kV cell. |
 | **ATE &amp; Signals** | **[OpenATE Sequencer](https://kiran10299.github.io/openate.html)** · **[EdgeVibe FFT](https://kiran10299.github.io/edgevibe.html)** *(A4 Audit)* · **[NI TDMS Scope](https://kiran10299.github.io/tdms-plotter.html)** | 8-step PDU qualification &amp; Lab Gremlins; 512-pt FFT + Inferno Waterfall + opt-in Mic FFT + Modbus registers; binary `.tdms`/CSV LTTB oscilloscope. |
 | **Fieldbus &amp; SLAM** | **[OmniComm Studio](https://kiran10299.github.io/omnicomm.html)** · **[2D LiDAR SLAM](https://kiran10299.github.io/slam.html)** | SCPI/VISA, Modbus RTU/TCP, CAN 2.0, RS-485 &amp; USB cam; 360° LiDAR, Bayesian log-odds mapping &amp; Frontier A*. |
@@ -121,7 +121,7 @@ Jump directly to a role-tailored view of projects, Signal-Flow Architecture Diag
 <table>
   <tr>
     <td width="50%">
-      <h3>🤖 <a href="https://github.com/kiran10299/Dost-AI-Android">Dost-AI-Android (Native Assistant)</a> · <a href="https://github.com/kiran10299/Dost-AI-Android/releases/latest/download/DostAI-Assistant.apk">APK v1.5 ↗</a></h3>
+      <h3>🤖 <a href="https://github.com/kiran10299/Dost-AI-Android">Dost-AI-Android (Native Assistant)</a> · <a href="https://github.com/kiran10299/Dost-AI-Android/releases/latest/download/DostAI-Assistant.apk">APK v1.10 ↗</a></h3>
       <p>Native Kotlin Android Digital Assistant APK with Long-Press Volume Up Accessibility trigger, call-safe wake listener, app-first OTT launcher, hardware settings control &amp; two-way cloud memory sync (<a href="https://kiran10299.github.io/dost-ai.html">Web OS ↗</a>).</p>
     </td>
     <td width="50%">
@@ -165,6 +165,7 @@ Jump directly to a role-tailored view of projects, Signal-Flow Architecture Diag
 
 ### ✍️ Technical Case Studies &amp; Engineering Articles
 
+- 🔌 **[Zero-Backend 3D HIL ATE Rack, WebSerial Bridge &amp; Voice SCPI Bus](https://kiran10299.github.io/blog-3d-hil-ate-voice-bus.html)** — 6-unit EIA-310 ATE chassis, `BroadcastChannel` SCPI routing across Dataflow/SLAM/OmniComm, USB WebSerial streaming &amp; SSE Live Interview Mirror.
 - 🤖 **[Architecting Dost.ai OS: Web, Kotlin Android &amp; Cloudflare Edge](https://kiran10299.github.io/blog-dost-ai-multi-device-os.html)** — Deterministic SHA-256 Fleet Bus, Native Kotlin Default Assistant APK, Cloudflare Worker secrets, Spotify Connect &amp; KV memory sync.
 - 🔬 **[Wear Scar Detection with YOLO, Python and LabVIEW](https://kiran10299.github.io/blog-wear-scar-yolo-labview.html)** — Automating optical tribology metrology with YOLOv5, R-L deconvolution, 96-Ray RANSAC &amp; LabVIEW binary TCP sequencing.
 - ⚡ **[Designing a Hardware Abstraction Layer (HAL) for Mixed-Vendor ATE](https://kiran10299.github.io/blog-hal-mixed-vendor-ate.html)** — Decoupling Keysight, Yokogawa, HIOKI, Anritsu &amp; Modbus PLCs via interchangeable simulation drivers.
