@@ -13,6 +13,9 @@
   <a href="https://kiran10299.github.io/" target="_blank">
     <img alt="Interactive Portfolio" src="https://img.shields.io/badge/Portfolio-kiran10299.github.io-38bdf8?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
+  <a href="https://github.com/kiran10299/Dost-AI-Android/releases/latest/download/DostAI-Assistant.apk" target="_blank">
+    <img alt="Dost.ai Android APK" src="https://img.shields.io/badge/Dost.ai_Android_APK-v1.5_Kotlin-22c55e?style=for-the-badge&logo=android&logoColor=white"/>
+  </a>
   <a href="https://kiran10299.github.io/labs.html" target="_blank">
     <img alt="14 Live Labs" src="https://img.shields.io/badge/14%20Browser%20Labs-Zero%20Backend-6366f1?style=for-the-badge"/>
   </a>
@@ -100,6 +103,7 @@ Jump directly to a role-tailored view of projects, Signal-Flow Architecture Diag
 | **ATE &amp; Signals** | **[OpenATE Sequencer](https://kiran10299.github.io/openate.html)** · **[EdgeVibe FFT](https://kiran10299.github.io/edgevibe.html)** *(A4 Audit)* · **[NI TDMS Scope](https://kiran10299.github.io/tdms-plotter.html)** | 8-step PDU qualification &amp; Lab Gremlins; 512-pt FFT + Inferno Waterfall + opt-in Mic FFT + Modbus registers; binary `.tdms`/CSV LTTB oscilloscope. |
 | **Fieldbus &amp; SLAM** | **[OmniComm Studio](https://kiran10299.github.io/omnicomm.html)** · **[2D LiDAR SLAM](https://kiran10299.github.io/slam.html)** | SCPI/VISA, Modbus RTU/TCP, CAN 2.0, RS-485 &amp; USB cam; 360° LiDAR, Bayesian log-odds mapping &amp; Frontier A*. |
 | **Vision &amp; Tools** | **[Posture AI](https://kiran10299.github.io/posture.html)** · **[Gesture OS](https://kiran10299.github.io/gesture.html)** · **[Speed Radar](https://kiran10299.github.io/speed-trap.html)** · **[Bench Tools](https://kiran10299.github.io/tools.html)** | EAR drowsiness &amp; `solvePnP`; 21-pt hand air scroll; centroid speed gates &amp; JET heatmap; offline 4–20 mA / PT100 / CRC-16 calculators. |
+| **Multi-Device AI** | **[Dost.ai Web OS](https://kiran10299.github.io/dost-ai.html)** · **[Dost-AI Android APK](https://github.com/kiran10299/Dost-AI-Android)** | Voice HUD, SHA-256 Fleet Bus (Phone ↔ Windows ↔ Browser), Native Kotlin Android Digital Assistant, Cloudflare KV Cloud Sync &amp; Spotify Connect. |
 
 ---
 
@@ -108,32 +112,42 @@ Jump directly to a role-tailored view of projects, Signal-Flow Architecture Diag
 <table>
   <tr>
     <td width="50%">
-      <h3>🌐 <a href="https://github.com/kiran10299/kiran10299.github.io">Portfolio &amp; 14 Browser Labs</a> · <a href="https://kiran10299.github.io/">Live ↗</a></h3>
-      <p>Full portfolio featuring client-side <strong>YOLOv5s ONNX WASM metrology</strong>, 14 zero-backend ATE/PLC/SLAM labs, shared white-paper A4 certificate kit, and 38-check headless Chromium CI.</p>
+      <h3>🤖 <a href="https://github.com/kiran10299/Dost-AI-Android">Dost-AI-Android (Native Assistant)</a> · <a href="https://github.com/kiran10299/Dost-AI-Android/releases/latest/download/DostAI-Assistant.apk">APK v1.5 ↗</a></h3>
+      <p>Native Kotlin Android Digital Assistant APK with Long-Press Volume Up Accessibility trigger, call-safe wake listener, app-first OTT launcher, hardware settings control &amp; two-way cloud memory sync (<a href="https://kiran10299.github.io/dost-ai.html">Web OS ↗</a>).</p>
     </td>
+    <td width="50%">
+      <h3>🌐 <a href="https://github.com/kiran10299/kiran10299.github.io">Portfolio &amp; 14 Browser Labs</a> · <a href="https://kiran10299.github.io/">Live ↗</a></h3>
+      <p>Full portfolio featuring client-side <strong>YOLOv5s ONNX WASM metrology</strong>, 14 zero-backend ATE/PLC/SLAM labs, Dost.ai Multi-Device OS, shared A4 report kit, and 38-check headless Chromium CI.</p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%">
       <h3>🛰️ <a href="https://github.com/kiran10299/Universal-Device-Communicator">OmniComm Studio</a> · <a href="https://kiran10299.github.io/omnicomm.html">Live ↗</a></h3>
       <p>Unified Python SDK &amp; Web console for <strong>9 protocols</strong>: SCPI/VISA, RS-232/485, Modbus RTU/TCP, TCP, UDP, Telnet, CAN Bus 2.0A/B, and USB/DirectShow/TCP cameras.</p>
     </td>
-  </tr>
-  <tr>
     <td width="50%">
       <h3>📋 <a href="https://github.com/kiran10299/OpenATE-Engine">OpenATE-Engine</a> · <a href="https://kiran10299.github.io/openate.html">Live ↗</a></h3>
       <p>Modular Python ATE Test Executive with Keysight SCPI/VISA HAL drivers, limit compliance engine, SQLite audit runs, and A4/HTML/CSV compliance reports.</p>
     </td>
+  </tr>
+  <tr>
     <td width="50%">
       <h3>📈 <a href="https://github.com/kiran10299/EdgeVibe-Pro">EdgeVibe-Pro</a> · <a href="https://kiran10299.github.io/edgevibe.html">Live ↗</a></h3>
       <p>1000 Hz multi-sensor RingBuffer DAQ, Hann-windowed FFT, excess kurtosis bearing diagnostics, ISO 10816-3 safety trips &amp; Modbus TCP registers (40001–40008).</p>
     </td>
-  </tr>
-  <tr>
     <td width="50%">
       <h3>⚙️ <a href="https://github.com/kiran10299/LabVIEW-Python-AI-Bridge">LabVIEW-Python-AI-Bridge</a> · <a href="https://kiran10299.github.io/vision.html">Live ↗</a></h3>
       <p>Zero-dependency Python Node + newline-JSON TCP bridge streaming LabVIEW DAQ waveforms into spectral DFT peak, kurtosis &amp; ISO 10816-3 health evaluation.</p>
     </td>
+  </tr>
+  <tr>
     <td width="50%">
-      <h3>🤖 <a href="https://github.com/kiran10299/2D-LiDAR-SLAM-Simulator">2D LiDAR SLAM</a> · <a href="https://kiran10299.github.io/slam.html">Live ↗</a></h3>
+      <h3>🧭 <a href="https://github.com/kiran10299/2D-LiDAR-SLAM-Simulator">2D LiDAR SLAM</a> · <a href="https://kiran10299.github.io/slam.html">Live ↗</a></h3>
       <p>360° planar LiDAR raycaster, Bayesian Log-Odds Occupancy Grid, inflated A* path planner &amp; autonomous frontier exploration.</p>
+    </td>
+    <td width="50%">
+      <h3>👁️ <a href="https://github.com/kiran10299/Smart-Posture-Drowsiness-Monitor">Smart Posture AI</a> · <a href="https://kiran10299.github.io/posture.html">Live ↗</a></h3>
+      <p>Real-time MediaPipe Eye Aspect Ratio (EAR) fatigue alerts, 3D head pose estimation, and cervical slouch detection.</p>
     </td>
   </tr>
 </table>
@@ -150,6 +164,6 @@ Jump directly to a role-tailored view of projects, Signal-Flow Architecture Diag
 
 ### 🛠️ Engineering Stack
 
-**Languages &amp; Runtime:** LabVIEW (DQMH · QMH · JKI State Machine) · Python · JavaScript · C/C++  
+**Languages &amp; Runtime:** LabVIEW (DQMH · QMH · JKI State Machine) · Python · Kotlin (Android) · JavaScript · C/C++  
 **Industrial Buses &amp; HAL:** SCPI/VISA · GPIB · RS-485 / RS-232 · Modbus RTU/TCP · CAN Bus 2.0A/B · Mitsubishi FX5U PLC · Yokogawa GM10 · Advantech ADAM  
 **Robotics &amp; Vision:** ROS · Gazebo · RViz · 2D LiDAR SLAM · OpenCV · YOLOv5/v8/v11 · ONNX Runtime · TensorFlow · MediaPipe · DeepSORT
