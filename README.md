@@ -22,6 +22,9 @@
   <a href="https://kiran10299.github.io/KIRAN_SHIVAKUMAR_RESUME.pdf" target="_blank">
     <img alt="2-Page Executive Resume PDF" src="https://img.shields.io/badge/Resume%20PDF-2--Page%20ATS-0f172a?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
   </a>
+  <a href="https://kiran10299.github.io/?fit=1" target="_blank">
+    <img alt="Match Your JD" src="https://img.shields.io/badge/Recruiter%20Tool-Match%20Your%20JD-a855f7?style=for-the-badge&logo=target&logoColor=white"/>
+  </a>
   <a href="https://www.linkedin.com/in/kiranshivakumar" target="_blank">
     <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
@@ -43,6 +46,12 @@
     <td width="50%" align="center">
       <a href="https://kiran10299.github.io/vision.html"><img src="https://kiran10299.github.io/og-vision.png" alt="Live YOLOv5s Wear-Scar ONNX AI Inspector" width="100%"/></a>
       <br/><sub><b>Live Client-Side YOLOv5s ONNX + 96-Ray RANSAC AI</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://kiran10299.github.io/labs.html"><img src="https://kiran10299.github.io/og-demo.gif" alt="Live Animated Walkthrough: Portfolio, YOLOv5s ONNX, HIL Rack, FX5U 5kV PLC &amp; Dost.ai OS" width="88%"/></a>
+      <br/><sub><b>Animated Live Tour: YOLOv5s Vision · 3-Bay HIL Rack · FX5U 5 kV PLC · Dost.ai Multi-Device OS</b></sub>
     </td>
   </tr>
 </table>
