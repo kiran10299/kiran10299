@@ -156,6 +156,7 @@ Jump directly to a role-tailored view of projects, Signal-Flow Architecture Diag
 
 ### ✍️ Technical Case Studies &amp; Engineering Articles
 
+- 🤖 **[Architecting Dost.ai OS: Web, Kotlin Android &amp; Cloudflare Edge](https://kiran10299.github.io/blog-dost-ai-multi-device-os.html)** — Deterministic SHA-256 Fleet Bus, Native Kotlin Default Assistant APK, Cloudflare Worker secrets, Spotify Connect &amp; KV memory sync.
 - 🔬 **[Wear Scar Detection with YOLO, Python and LabVIEW](https://kiran10299.github.io/blog-wear-scar-yolo-labview.html)** — Automating optical tribology metrology with YOLOv5, R-L deconvolution, 96-Ray RANSAC &amp; LabVIEW binary TCP sequencing.
 - ⚡ **[Designing a Hardware Abstraction Layer (HAL) for Mixed-Vendor ATE](https://kiran10299.github.io/blog-hal-mixed-vendor-ate.html)** — Decoupling Keysight, Yokogawa, HIOKI, Anritsu &amp; Modbus PLCs via interchangeable simulation drivers.
 - ⚙️ **[Building a LabVIEW Dataflow Engine in Vanilla JavaScript](https://kiran10299.github.io/blog-labview-dataflow-browser.html)** — Recursive Kahn topological sort, Shift Registers, PID anti-windup &amp; `Ctrl+E` Front Panel sync.
