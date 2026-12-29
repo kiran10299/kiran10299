@@ -1,28 +1,28 @@
 <div align="center">
 
-<a href="https://kiran10299.github.io/">
+<a href="https://kiranshivakumar.com/">
   <img src="assets/header-banner.svg" alt="Kiran Shivakumar — Application Engineer, LabVIEW ATE, AI Vision (YOLOv5s ONNX) &amp; ROS SLAM" width="100%" />
 </a>
 
 <br/><br/>
 
 <p>
-  <a href="https://kiran10299.github.io/vision.html" target="_blank">
+  <a href="https://kiranshivakumar.com/vision.html" target="_blank">
     <img alt="Live YOLOv5 AI" src="https://img.shields.io/badge/Live%20YOLOv5s%20AI-Browser%20ONNX%20WASM-10b981?style=for-the-badge&logo=onnx&logoColor=white"/>
   </a>
-  <a href="https://kiran10299.github.io/" target="_blank">
-    <img alt="Interactive Portfolio" src="https://img.shields.io/badge/Portfolio-kiran10299.github.io-38bdf8?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  <a href="https://kiranshivakumar.com/" target="_blank">
+    <img alt="Interactive Portfolio" src="https://img.shields.io/badge/Portfolio-kiranshivakumar.com-38bdf8?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
   <a href="https://github.com/kiran10299/Dost-AI-Android/releases/latest/download/DostAI-Assistant.apk" target="_blank">
     <img alt="Dost.ai Android APK" src="https://img.shields.io/badge/Dost.ai_Android_APK-v1.10_Kotlin-22c55e?style=for-the-badge&logo=android&logoColor=white"/>
   </a>
-  <a href="https://kiran10299.github.io/labs.html" target="_blank">
-    <img alt="14 Live Labs" src="https://img.shields.io/badge/14%20Browser%20Labs-Zero%20Backend-6366f1?style=for-the-badge"/>
+  <a href="https://kiranshivakumar.com/labs.html" target="_blank">
+    <img alt="32 Live Labs" src="https://img.shields.io/badge/32%20Browser%20%26%20Arcade%20Labs-Zero%20Backend-6366f1?style=for-the-badge"/>
   </a>
-  <a href="https://kiran10299.github.io/KIRAN_SHIVAKUMAR_RESUME.pdf" target="_blank">
+  <a href="https://kiranshivakumar.com/KIRAN_SHIVAKUMAR_RESUME.pdf" target="_blank">
     <img alt="2-Page Executive Resume PDF" src="https://img.shields.io/badge/Resume%20PDF-2--Page%20ATS-0f172a?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
   </a>
-  <a href="https://kiran10299.github.io/#recruiterStudio" target="_blank">
+  <a href="https://kiranshivakumar.com/?fit=1" target="_blank">
     <img alt="Match Your JD" src="https://img.shields.io/badge/Recruiter%20Tool-Match%20Your%20JD-a855f7?style=for-the-badge&logo=target&logoColor=white"/>
   </a>
   <a href="https://www.linkedin.com/in/kiranshivakumar" target="_blank">
@@ -40,17 +40,17 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="https://kiran10299.github.io/"><img src="https://kiran10299.github.io/og-preview.png" alt="Kiran Shivakumar Interactive Portfolio" width="100%"/></a>
+      <a href="https://kiranshivakumar.com/"><img src="https://kiranshivakumar.com/og-preview.png" alt="Kiran Shivakumar Interactive Portfolio" width="100%"/></a>
       <br/><sub><b>Interactive Portfolio &amp; A4 Architecture Briefs</b></sub>
     </td>
     <td width="50%" align="center">
-      <a href="https://kiran10299.github.io/vision.html"><img src="https://kiran10299.github.io/og-vision.png" alt="Live YOLOv5s Wear-Scar ONNX AI Inspector" width="100%"/></a>
+      <a href="https://kiranshivakumar.com/vision.html"><img src="https://kiranshivakumar.com/og-vision.png" alt="Live YOLOv5s Wear-Scar ONNX AI Inspector" width="100%"/></a>
       <br/><sub><b>Live Client-Side YOLOv5s ONNX + 96-Ray RANSAC AI</b></sub>
     </td>
   </tr>
   <tr>
     <td colspan="2" align="center">
-      <a href="https://kiran10299.github.io/labs.html"><img src="https://kiran10299.github.io/og-demo.gif" alt="Live Animated Walkthrough: Portfolio, YOLOv5s ONNX, HIL Rack, FX5U 5kV PLC &amp; Dost.ai OS" width="88%"/></a>
+      <a href="https://kiranshivakumar.com/labs.html"><img src="https://kiranshivakumar.com/og-demo.gif" alt="Live Animated Walkthrough: Portfolio, YOLOv5s ONNX, HIL Rack, FX5U 5kV PLC &amp; Dost.ai OS" width="88%"/></a>
       <br/><sub><b>Animated Live Tour: YOLOv5s Vision · 3-Bay HIL Rack · FX5U 5 kV PLC · Dost.ai Multi-Device OS</b></sub>
     </td>
   </tr>
@@ -64,10 +64,10 @@
 
 Jump directly to a role-tailored view of projects, Signal-Flow Architecture Diagrams, and matching live proofs:
 
-- ⚡ **[LabVIEW, ATE &amp; Fieldbus Track](https://kiran10299.github.io/?focus=ate)** — ISRO SAC RF ATE, Tata Power 5 kV Bench, NPCIL RS-485, GACL 19× GM10 SCADA, OpenATE &amp; FX5U PLC.
-- 🔬 **[AI &amp; Computer Vision Track](https://kiran10299.github.io/?focus=vision)** — Live client-side `best.pt` YOLOv5s ONNX wear-scar inspector (`±0.003 mm` Python parity), DeepSORT &amp; MediaPipe.
-- 🤖 **[Robotics &amp; ROS SLAM Track](https://kiran10299.github.io/?focus=robotics)** — ROS, Gazebo, RViz, 2D LiDAR Occupancy-Grid SLAM, Frontier Exploration &amp; A* Navigation.
-- 📑 **[Executive Portfolio Dossier Packet](https://kiran10299.github.io/?packet=1)** · **[Print-Ready 2-Page Resume PDF](https://kiran10299.github.io/KIRAN_SHIVAKUMAR_RESUME.pdf)**
+- ⚡ **[LabVIEW, ATE &amp; Fieldbus Track](https://kiranshivakumar.com/?focus=ate)** — ISRO SAC RF ATE, Tata Power 5 kV Bench, NPCIL RS-485, GACL 19× GM10 SCADA, OpenATE &amp; FX5U PLC.
+- 🔬 **[AI &amp; Computer Vision Track](https://kiranshivakumar.com/?focus=vision)** — Live client-side `best.pt` YOLOv5s ONNX wear-scar inspector (`±0.003 mm` Python parity), DeepSORT &amp; MediaPipe.
+- 🤖 **[Robotics &amp; ROS SLAM Track](https://kiranshivakumar.com/?focus=robotics)** — ROS, Gazebo, RViz, 2D LiDAR Occupancy-Grid SLAM, Frontier Exploration &amp; A* Navigation.
+- 📑 **[Executive Portfolio Dossier Packet](https://kiranshivakumar.com/?packet=1)** · **[Print-Ready 2-Page Resume PDF](https://kiranshivakumar.com/KIRAN_SHIVAKUMAR_RESUME.pdf)**
 
 ---
 
@@ -80,8 +80,8 @@ Jump directly to a role-tailored view of projects, Signal-Flow Architecture Diag
 
 | Benchmark | Measured Result | Interactive Verification |
 | :--- | :--- | :--- |
-| **PyTorch ↔ Browser ONNX Parity** | `±0.003 mm` (`0.045 px` / `0.00082` conf) | [`vision.html`](https://kiran10299.github.io/vision.html) (Runs `best.pt` FP16 ONNX locally) |
-| **Inspection Cycle Speedup** | `85%` cycle time reduction vs manual microscopy | [`blog-wear-scar-yolo-labview.html`](https://kiran10299.github.io/blog-wear-scar-yolo-labview.html) |
+| **PyTorch ↔ Browser ONNX Parity** | `±0.003 mm` (`0.045 px` / `0.00082` conf) | [`vision.html`](https://kiranshivakumar.com/vision.html) (Runs `best.pt` FP16 ONNX locally) |
+| **Inspection Cycle Speedup** | `85%` cycle time reduction vs manual microscopy | [`blog-wear-scar-yolo-labview.html`](https://kiranshivakumar.com/blog-wear-scar-yolo-labview.html) |
 | **Automated Quality Assurance** | `38 / 38` headless Chromium CI checks across 19 pages | `scripts/ci_audit.py` (`360px` &amp; `1440px`, 0 trackers) |
 | **White-Paper Report Architecture** | Unified printable A4 PDF/HTML certificates &amp; briefs | 4 Labs + 9 Case-Study Briefs (`report-kit.js`) |
 
@@ -102,17 +102,19 @@ Jump directly to a role-tailored view of projects, Signal-Flow Architecture Diag
 
 ---
 
-### 🧪 14 Live Zero-Backend Browser Labs (`kiran10299.github.io`)
+### 🧪 32 Live Zero-Backend Browser &amp; Arcade Labs (`kiranshivakumar.com`)
+
+> Full directory &amp; instructions: **[kiranshivakumar.com/labs.html](https://kiranshivakumar.com/labs.html)** · **[Play Lab &amp; Arcade Shelf](https://kiranshivakumar.com/fun.html)** · **[Living Portfolio Soul Companion](https://kiranshivakumar.com/)**
 
 | Domain | Interactive Browser Workbench | What You Can Test Live |
 | :--- | :--- | :--- |
-| **Flagship AI** | **[Live YOLOv5 Wear-Scar AI](https://kiran10299.github.io/vision.html)** *(A4 Cert Export)* | Runs trained `best.pt` (`13.8 MB` FP16 ONNX WASM) + YCrCb Richardson–Lucy deconvolution, CLAHE &amp; 96-ray RANSAC ellipse fit; supports folder batch &amp; webcam. |
-| **HIL &amp; Rack** | **[Split-Screen Virtual HIL Rack](https://kiran10299.github.io/hil-rack.html)** · **[19-Inch ATE Rack Tour](https://kiran10299.github.io/rack-tour.html)** | Docks Dataflow ↔ 2D SLAM ↔ OmniComm over `BroadcastChannel` + **USB WebSerial Bridge & SSE Live Interview Mirror**; clickable 6-unit EIA-310 rack (`PNA-X`, `FX5U 5 kV`, `GM10`). |
-| **LabVIEW &amp; PLC** | **[Dataflow Playground](https://kiran10299.github.io/dataflow.html)** · **[FX5U PLC Ladder](https://kiran10299.github.io/plc-ladder.html)** *(A4 Cert)* | Block Diagram ↔ `Ctrl+E` Front Panel, PID loop, `Ctrl+U` *2014 Spaghetti VI Detox*; 5-rung FX5U ladder + `TON` timer + 5 kV cell. |
-| **ATE &amp; Signals** | **[OpenATE Sequencer](https://kiran10299.github.io/openate.html)** · **[EdgeVibe FFT](https://kiran10299.github.io/edgevibe.html)** *(A4 Audit)* · **[NI TDMS Scope](https://kiran10299.github.io/tdms-plotter.html)** | 8-step PDU qualification &amp; Lab Gremlins; 512-pt FFT + Inferno Waterfall + opt-in Mic FFT + Modbus registers; binary `.tdms`/CSV LTTB oscilloscope. |
-| **Fieldbus &amp; SLAM** | **[OmniComm Studio](https://kiran10299.github.io/omnicomm.html)** · **[2D LiDAR SLAM](https://kiran10299.github.io/slam.html)** | SCPI/VISA, Modbus RTU/TCP, CAN 2.0, RS-485 &amp; USB cam; 360° LiDAR, Bayesian log-odds mapping &amp; Frontier A*. |
-| **Vision &amp; Tools** | **[Posture AI](https://kiran10299.github.io/posture.html)** · **[Gesture OS](https://kiran10299.github.io/gesture.html)** · **[Speed Radar](https://kiran10299.github.io/speed-trap.html)** · **[Bench Tools](https://kiran10299.github.io/tools.html)** | EAR drowsiness &amp; `solvePnP`; 21-pt hand air scroll; centroid speed gates &amp; JET heatmap; offline 4–20 mA / PT100 / CRC-16 calculators. |
-| **Multi-Device AI** | **[Dost.ai Web OS](https://kiran10299.github.io/dost-ai.html)** · **[Dost-AI Android APK](https://github.com/kiran10299/Dost-AI-Android)** | Voice HUD, SHA-256 Fleet Bus (Phone ↔ Windows ↔ Browser), Native Kotlin Android Digital Assistant, Cloudflare KV Cloud Sync &amp; Spotify Connect. |
+| **3D CAD Twins** | **[3D Mechatronics Twin](https://kiranshivakumar.com/twin3d.html)** (`3 .STEP` models) | Real Build123d / OCCT **Tribology Fixture**, **ISRO Dual-Axis RF Antenna Gimbal** (+ Polar Sky Plot &amp; Friis link budget), and **Parallel-Jaw Servo Gripper** (+ pinch force). |
+| **ATE &amp; LabVIEW** | **[LabVIEW Diff Studio v7](https://kiranshivakumar.com/labview-diff.html)** · **[Mini TestStand](https://kiranshivakumar.com/seq-lab.html)** · **[Live Bench Console](https://kiranshivakumar.com/bench-live.html)** | Zero-license binary `.vi` diff + call-graph explorer; Setup/Main/Cleanup sequencer + Cpk reports; localhost SCPI/Modbus HTTP bridge (`bench_bridge.py`) + SIM fallback. |
+| **Control &amp; RF** | **[PID Tuning Lab](https://kiranshivakumar.com/pid-lab.html)** · **[Logic Analyzer](https://kiranshivakumar.com/logic-lab.html)** · **[RF Smith Chart](https://kiranshivakumar.com/rf-smith.html)** | Real RK2 ODE PID tuning + LabVIEW/ST/Python codegen; UART/SPI/I2C/Modbus RTU CRC-16 decoder; Touchstone `.s1p`/`.s2p` Smith chart &amp; L-section matcher. |
+| **Flagship AI** | **[Live YOLOv5 Wear-Scar AI](https://kiranshivakumar.com/vision.html)** · **[Posture AI](https://kiranshivakumar.com/posture.html)** · **[Gesture OS](https://kiranshivakumar.com/gesture.html)** | Runs trained `best.pt` (`13.8 MB` FP16 ONNX WASM) + R-L deconvolution &amp; 96-ray RANSAC; EAR fatigue &amp; `solvePnP`; 21-pt hand air scroll. |
+| **HIL, PLC &amp; SLAM** | **[Split-Screen HIL Rack](https://kiranshivakumar.com/hil-rack.html)** · **[FX5U PLC Ladder](https://kiranshivakumar.com/plc-ladder.html)** · **[2D LiDAR SLAM](https://kiranshivakumar.com/slam.html)** | Dataflow ↔ SLAM ↔ OmniComm over `BroadcastChannel` + **USB WebSerial Bridge &amp; SSE Live Interview Mirror**; 5-rung FX5U ladder + 5 kV cell; Bayesian log-odds mapping &amp; Frontier A*. |
+| **Multi-Device AI** | **[Dost.ai Web OS](https://kiranshivakumar.com/dost-ai.html)** · **[Dost-AI Android APK](https://github.com/kiran10299/Dost-AI-Android)** | Voice HUD, SHA-256 Fleet Bus (Phone ↔ Windows ↔ Browser), Native Kotlin Android Digital Assistant (`v1.10`), Cloudflare KV Cloud Sync &amp; Spotify Connect. |
+| **Arcade &amp; Games** | **[Magic-Smoke Escape](https://kiranshivakumar.com/chip-escape.html)** · **[LiDAR Bot Sumo](https://kiranshivakumar.com/lidar-sumo.html)** · **[SCPI Synth](https://kiranshivakumar.com/scpi-synth.html)** · **[Cable Hell](https://kiranshivakumar.com/cable-hell.html)** · **[Mission Control](https://kiranshivakumar.com/mission-ctrl.html)** | 90s 4-trap hardware escape room + cert PNG; 60 Hz fixed-timestep 1P AI / 2P sumo duel; 16-step lookahead Web Audio beatbox + `.WAV` export; EMI rack puzzle; T−60s launch sim. |
 
 ---
 
@@ -122,40 +124,60 @@ Jump directly to a role-tailored view of projects, Signal-Flow Architecture Diag
   <tr>
     <td width="50%">
       <h3>🤖 <a href="https://github.com/kiran10299/Dost-AI-Android">Dost-AI-Android (Native Assistant)</a> · <a href="https://github.com/kiran10299/Dost-AI-Android/releases/latest/download/DostAI-Assistant.apk">APK v1.10 ↗</a></h3>
-      <p>Native Kotlin Android Digital Assistant APK with Long-Press Volume Up Accessibility trigger, call-safe wake listener, app-first OTT launcher, hardware settings control &amp; two-way cloud memory sync (<a href="https://kiran10299.github.io/dost-ai.html">Web OS ↗</a>).</p>
+      <p>Native Kotlin Android Digital Assistant APK with Long-Press Volume Up Accessibility trigger, call-safe wake listener, app-first OTT launcher, hardware settings control &amp; two-way cloud memory sync (<a href="https://kiranshivakumar.com/dost-ai.html">Web OS ↗</a>).</p>
     </td>
     <td width="50%">
-      <h3>🌐 <a href="https://github.com/kiran10299/kiran10299.github.io">Portfolio &amp; 14 Browser Labs</a> · <a href="https://kiran10299.github.io/">Live ↗</a></h3>
-      <p>Full portfolio featuring client-side <strong>YOLOv5s ONNX WASM metrology</strong>, 14 zero-backend ATE/PLC/SLAM labs, Dost.ai Multi-Device OS, shared A4 report kit, and 38-check headless Chromium CI.</p>
+      <h3>🌐 <a href="https://github.com/kiran10299/kiran10299.github.io">Portfolio &amp; 32 Browser &amp; Arcade Labs</a> · <a href="https://kiranshivakumar.com/">Live ↗</a></h3>
+      <p>Full portfolio featuring <strong>Living Portfolio Soul v2</strong>, 3 real Build123d 3D CAD twins, client-side <strong>YOLOv5s ONNX WASM</strong>, Mini TestStand, Logic Analyzer, RF Smith Chart, 7 arcade games &amp; zero-backend labs.</p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <h3>🛰️ <a href="https://github.com/kiran10299/Universal-Device-Communicator">OmniComm Studio</a> · <a href="https://kiran10299.github.io/omnicomm.html">Live ↗</a></h3>
+      <h3>🧪 <a href="https://github.com/kiran10299/LabVIEW-Diff-Studio">LabVIEW-Diff-Studio</a> · <a href="https://kiranshivakumar.com/labview-diff.html">Live ↗</a></h3>
+      <p>Zero-license pure-Python binary <code>.vi</code>/<code>.ctl</code> diff engine, SVG Execution Flowcharts, Blast-Radius call graphs, VI Analyzer grading &amp; ~2s binary grep.</p>
+    </td>
+    <td width="50%">
+      <h3>🧰 <a href="https://github.com/kiran10299/ate-bench-kit">ate-bench-kit (MIT + CI)</a> · <a href="https://kiranshivakumar.com/bench-live.html">Live ↗</a></h3>
+      <p>Zero-bloat Python ATE toolkit: localhost SCPI/Serial/Modbus TCP HTTP bridge (<code>bench_bridge.py</code>), anti-windup PID controller, LabVIEW &amp; IEC-ST templates, and green GitHub Actions CI.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>🔋 <a href="https://github.com/kiran10299/dost-desktop-core-v3">dost-desktop-core-v3 (MIT + CI)</a></h3>
+      <p>Lean, battery-friendly desktop reminder engine (&lt;0.5% idle CPU event-driven scheduler, webcam disabled by default, atomic JSON storage, multi-monitor DPI clamping).</p>
+    </td>
+    <td width="50%">
+      <h3>🛰️ <a href="https://github.com/kiran10299/Universal-Device-Communicator">OmniComm Studio</a> · <a href="https://kiranshivakumar.com/omnicomm.html">Live ↗</a></h3>
       <p>Unified Python SDK &amp; Web console for <strong>9 protocols</strong>: SCPI/VISA, RS-232/485, Modbus RTU/TCP, TCP, UDP, Telnet, CAN Bus 2.0A/B, and USB/DirectShow/TCP cameras.</p>
     </td>
+  </tr>
+  <tr>
     <td width="50%">
-      <h3>📋 <a href="https://github.com/kiran10299/OpenATE-Engine">OpenATE-Engine</a> · <a href="https://kiran10299.github.io/openate.html">Live ↗</a></h3>
+      <h3>📋 <a href="https://github.com/kiran10299/OpenATE-Engine">OpenATE-Engine</a> · <a href="https://kiranshivakumar.com/openate.html">Live ↗</a></h3>
       <p>Modular Python ATE Test Executive with Keysight SCPI/VISA HAL drivers, limit compliance engine, SQLite audit runs, and A4/HTML/CSV compliance reports.</p>
+    </td>
+    <td width="50%">
+      <h3>🖥️ <a href="https://github.com/kiran10299/Dost-Desktop-Core">Dost-Desktop-Core</a></h3>
+      <p>Windows desktop companion core powering voice/HUD shortcuts, fleet bus sync, and local automation paired with Dost-AI Android &amp; Web OS.</p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <h3>📈 <a href="https://github.com/kiran10299/EdgeVibe-Pro">EdgeVibe-Pro</a> · <a href="https://kiran10299.github.io/edgevibe.html">Live ↗</a></h3>
+      <h3>📈 <a href="https://github.com/kiran10299/EdgeVibe-Pro">EdgeVibe-Pro</a> · <a href="https://kiranshivakumar.com/edgevibe.html">Live ↗</a></h3>
       <p>1000 Hz multi-sensor RingBuffer DAQ, Hann-windowed FFT, excess kurtosis bearing diagnostics, ISO 10816-3 safety trips &amp; Modbus TCP registers (40001–40008).</p>
     </td>
     <td width="50%">
-      <h3>⚙️ <a href="https://github.com/kiran10299/LabVIEW-Python-AI-Bridge">LabVIEW-Python-AI-Bridge</a> · <a href="https://kiran10299.github.io/vision.html">Live ↗</a></h3>
+      <h3>⚙️ <a href="https://github.com/kiran10299/LabVIEW-Python-AI-Bridge">LabVIEW-Python-AI-Bridge</a> · <a href="https://kiranshivakumar.com/vision.html">Live ↗</a></h3>
       <p>Zero-dependency Python Node + newline-JSON TCP bridge streaming LabVIEW DAQ waveforms into spectral DFT peak, kurtosis &amp; ISO 10816-3 health evaluation.</p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <h3>🧭 <a href="https://github.com/kiran10299/2D-LiDAR-SLAM-Simulator">2D LiDAR SLAM</a> · <a href="https://kiran10299.github.io/slam.html">Live ↗</a></h3>
+      <h3>🧭 <a href="https://github.com/kiran10299/2D-LiDAR-SLAM-Simulator">2D LiDAR SLAM</a> · <a href="https://kiranshivakumar.com/slam.html">Live ↗</a></h3>
       <p>360° planar LiDAR raycaster, Bayesian Log-Odds Occupancy Grid, inflated A* path planner &amp; autonomous frontier exploration.</p>
     </td>
     <td width="50%">
-      <h3>👁️ <a href="https://github.com/kiran10299/Smart-Posture-Drowsiness-Monitor">Smart Posture AI</a> · <a href="https://kiran10299.github.io/posture.html">Live ↗</a></h3>
+      <h3>👁️ <a href="https://github.com/kiran10299/Smart-Posture-Drowsiness-Monitor">Smart Posture AI</a> · <a href="https://kiranshivakumar.com/posture.html">Live ↗</a></h3>
       <p>Real-time MediaPipe Eye Aspect Ratio (EAR) fatigue alerts, 3D head pose estimation, and cervical slouch detection.</p>
     </td>
   </tr>
@@ -165,11 +187,11 @@ Jump directly to a role-tailored view of projects, Signal-Flow Architecture Diag
 
 ### ✍️ Technical Case Studies &amp; Engineering Articles
 
-- 🔌 **[Zero-Backend 3D HIL ATE Rack, WebSerial Bridge &amp; Voice SCPI Bus](https://kiran10299.github.io/blog-3d-hil-ate-voice-bus.html)** — 6-unit EIA-310 ATE chassis, `BroadcastChannel` SCPI routing across Dataflow/SLAM/OmniComm, USB WebSerial streaming &amp; SSE Live Interview Mirror.
-- 🤖 **[Architecting Dost.ai OS: Web, Kotlin Android &amp; Cloudflare Edge](https://kiran10299.github.io/blog-dost-ai-multi-device-os.html)** — Deterministic SHA-256 Fleet Bus, Native Kotlin Default Assistant APK, Cloudflare Worker secrets, Spotify Connect &amp; KV memory sync.
-- 🔬 **[Wear Scar Detection with YOLO, Python and LabVIEW](https://kiran10299.github.io/blog-wear-scar-yolo-labview.html)** — Automating optical tribology metrology with YOLOv5, R-L deconvolution, 96-Ray RANSAC &amp; LabVIEW binary TCP sequencing.
-- ⚡ **[Designing a Hardware Abstraction Layer (HAL) for Mixed-Vendor ATE](https://kiran10299.github.io/blog-hal-mixed-vendor-ate.html)** — Decoupling Keysight, Yokogawa, HIOKI, Anritsu &amp; Modbus PLCs via interchangeable simulation drivers.
-- ⚙️ **[Building a LabVIEW Dataflow Engine in Vanilla JavaScript](https://kiran10299.github.io/blog-labview-dataflow-browser.html)** — Recursive Kahn topological sort, Shift Registers, PID anti-windup &amp; `Ctrl+E` Front Panel sync.
+- 🔌 **[Zero-Backend 3D HIL ATE Rack, WebSerial Bridge &amp; Voice SCPI Bus](https://kiranshivakumar.com/blog-3d-hil-ate-voice-bus.html)** — 6-unit EIA-310 ATE chassis, `BroadcastChannel` SCPI routing across Dataflow/SLAM/OmniComm, USB WebSerial streaming &amp; SSE Live Interview Mirror.
+- 🤖 **[Architecting Dost.ai OS: Web, Kotlin Android &amp; Cloudflare Edge](https://kiranshivakumar.com/blog-dost-ai-multi-device-os.html)** — Deterministic SHA-256 Fleet Bus, Native Kotlin Default Assistant APK, Cloudflare Worker secrets, Spotify Connect &amp; KV memory sync.
+- 🔬 **[Wear Scar Detection with YOLO, Python and LabVIEW](https://kiranshivakumar.com/blog-wear-scar-yolo-labview.html)** — Automating optical tribology metrology with YOLOv5, R-L deconvolution, 96-Ray RANSAC &amp; LabVIEW binary TCP sequencing.
+- ⚡ **[Designing a Hardware Abstraction Layer (HAL) for Mixed-Vendor ATE](https://kiranshivakumar.com/blog-hal-mixed-vendor-ate.html)** — Decoupling Keysight, Yokogawa, HIOKI, Anritsu &amp; Modbus PLCs via interchangeable simulation drivers.
+- ⚙️ **[Building a LabVIEW Dataflow Engine in Vanilla JavaScript](https://kiranshivakumar.com/blog-labview-dataflow-browser.html)** — Recursive Kahn topological sort, Shift Registers, PID anti-windup &amp; `Ctrl+E` Front Panel sync.
 
 ---
 
