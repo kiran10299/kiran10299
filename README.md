@@ -17,7 +17,7 @@
     <img alt="Dost.ai Android APK" src="https://img.shields.io/badge/Dost.ai_Android_APK-v1.10_Kotlin-22c55e?style=for-the-badge&logo=android&logoColor=white"/>
   </a>
   <a href="https://kiranshivakumar.com/labs.html" target="_blank">
-    <img alt="36 Live Labs" src="https://img.shields.io/badge/36%20Browser%20%26%20Arcade%20Labs-Zero%20Backend-6366f1?style=for-the-badge"/>
+    <img alt="42 Live Labs" src="https://img.shields.io/badge/42%20Browser%20%26%20Arcade%20Labs-Zero%20Backend-6366f1?style=for-the-badge"/>
   </a>
   <a href="https://kiranshivakumar.com/KIRAN_SHIVAKUMAR_RESUME.pdf" target="_blank">
     <img alt="2-Page Executive Resume PDF" src="https://img.shields.io/badge/Resume%20PDF-2--Page%20ATS-0f172a?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
@@ -102,7 +102,7 @@ Jump directly to a role-tailored view of projects, Signal-Flow Architecture Diag
 
 ---
 
-### 🧪 36 Live Zero-Backend Browser &amp; Arcade Labs (`kiranshivakumar.com`)
+### 🧪 42 Live Zero-Backend Browser &amp; Arcade Labs (`kiranshivakumar.com`)
 
 > Full directory &amp; instructions: **[kiranshivakumar.com/labs.html](https://kiranshivakumar.com/labs.html)** · **[Play Lab &amp; Arcade Shelf](https://kiranshivakumar.com/fun.html)** · **[Living Portfolio Soul Companion](https://kiranshivakumar.com/)**
 
@@ -127,7 +127,7 @@ Jump directly to a role-tailored view of projects, Signal-Flow Architecture Diag
       <p>Native Kotlin Android Digital Assistant APK with Long-Press Volume Up Accessibility trigger, call-safe wake listener, app-first OTT launcher, hardware settings control &amp; two-way cloud memory sync (<a href="https://kiranshivakumar.com/dost-ai.html">Web OS ↗</a>).</p>
     </td>
     <td width="50%">
-      <h3>🌐 <a href="https://github.com/kiran10299/kiran10299.github.io">Portfolio &amp; 36 Browser &amp; Arcade Labs</a> · <a href="https://kiranshivakumar.com/">Live ↗</a></h3>
+      <h3>🌐 <a href="https://github.com/kiran10299/kiran10299.github.io">Portfolio &amp; 42 Browser &amp; Arcade Labs</a> · <a href="https://kiranshivakumar.com/">Live ↗</a></h3>
       <p>Full portfolio featuring <strong>Living Portfolio Soul v2</strong>, 3 real Build123d 3D CAD twins, client-side <strong>YOLOv5s ONNX WASM</strong>, Mini TestStand, Logic Analyzer, RF Smith Chart, 7 arcade games &amp; zero-backend labs.</p>
     </td>
   </tr>
